@@ -2,5 +2,7 @@
 // bombca
 int main(){
     printf("b");
-    return 0;
+    // change 
+    printf("shoot");
+     return 0;
 }
